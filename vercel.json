@@ -1,0 +1,8 @@
+{
+  "rewrites": [
+    {
+      "source": "/api/(.*)",
+      "destination": "https://project-w1gn9.vercel.app/api/$1"
+    }
+  ]
+}
